@@ -1,0 +1,57 @@
+@charset "utf-8";
+* {
+  box-sizing: border-box;
+}
+
+/* メニュー共通スタイル */
+.menu {
+  position: relative;
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  font-size: 1.5rem;
+}
+.menu a {
+  color: #0bd;
+  padding: .5rem;
+  text-decoration: none;
+  transition: color .4s;
+}
+
+
+
+
+.fade-in{
+    opacity: 0;
+    transition: opacity 2s ease-in-out;
+}
+.fade-in.show{
+    opacity: 1;
+}
+
+.wrapper{
+    max-width: 600px;
+    margin: auto;
+    padding: 2rem;
+}
+.flex{
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+
+
+
+h1{
+    text-align: center;
+    margin: 50vh 0;
+}
+img{
+    width: 200px;
+    height: 160px;
+    object-fit: contain;
+}
+p{
+    line-height: 1.5;
+}

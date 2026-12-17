@@ -1,0 +1,49 @@
+@charset "utf-8";
+* {
+  box-sizing: border-box;
+}
+
+/* メニュー共通スタイル */
+.menu {
+  position: relative;
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  font-size: 1.5rem;
+}
+.menu a {
+  color: #0bd;
+  padding: .5rem;
+  text-decoration: none;
+  transition: color .4s;
+}
+
+
+
+
+.blur-img{
+    opacity: 0;
+    transition: 1s ease-in-out;
+    filter: blur(20px);
+    translate: 100px;
+}
+.blur-img.show{
+    opacity: 1;
+    filter: blur(0);
+    translate: 0;
+}
+
+
+
+h1{
+    text-align: center;
+    margin: 50vh 0;
+}
+img{
+    display: block;
+    margin: 0 auto 6rem;
+    max-width: 400px;
+    width: 90%;
+    height: auto;
+}
+

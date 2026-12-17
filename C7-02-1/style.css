@@ -1,0 +1,90 @@
+@charset "utf-8";
+* {
+  box-sizing: border-box;
+}
+
+/* メニュー共通スタイル */
+.menu {
+  position: relative;
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  font-size: 1.5rem;
+}
+.menu a {
+  color: #d65b98;
+  padding: .5rem;
+  text-decoration: none;
+  transition: color .4s;
+}
+
+
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+main{
+    flex: 4;
+}
+
+h1{
+    margin: 4rem 0;
+    text-align: center;
+}
+
+h2{
+    margin-top: 4rem;
+    font-size: 2rem;
+}
+
+.heading{
+    scroll-margin-top: 2rem;
+}
+
+
+.menu{
+    position: sticky;
+    top: 2rem;
+
+    background: #fce4ec;
+    list-style: none;
+    flex: 1;
+    margin-top: 4rem;
+    padding: 1rem 2rem;
+}
+
+.menu a{
+    display: block;
+    color: #d65b98;
+    padding: 1rem 0;
+    text-decoration: none;
+}
+
+
+body{
+    padding: 1rem;
+}
+main{
+    flex: 4;
+}
+h1{
+    margin: 4rem 0;
+    text-align: center;
+}
+h2{
+    margin-top: 4rem;
+    font-size: 2rem;
+}
+p{
+    font-size: 1.25rem;
+    line-height: 1.6;
+}
+.wrapper{
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+    max-width: 800px;
+    margin: auto;
+}
